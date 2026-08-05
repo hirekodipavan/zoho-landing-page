@@ -1,0 +1,398 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Position Example</title>
+    <style>
+      body {
+        background-color: red;
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+      .Main {
+        width: 100vw;
+        height: 100vh;
+        background-color: blueviolet;
+        position: relative;
+      }
+      .Box {
+        width: 20vw;
+        height: 40vh;
+        border-radius: 50px;
+        font-size: 250px;
+        color: white;
+        font-weight: bolder;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 1s ease-in-out;
+      }
+      .sub1 {
+        background-color: red;
+        position: absolute;
+        top: 30vh;
+        left: 4vh;
+      }
+      .sub2 {
+        background-color: green;
+        position: absolute;
+        top: 33vh;
+        left: 28vw;
+      }
+      .sub3 {
+        background-color: blue;
+        position: absolute;
+        top: 30vh;
+        right: 28vw;
+      }
+      .sub4 {
+        background-color: yellow;
+        position: absolute;
+        top: 33vh;
+        right: 4vh;
+      }
+      .sub5 img {
+        width: 300px;
+        object-fit: contain;
+        object-position: center;
+      }
+      .sub5 {
+        position: fixed;
+        top: 5px;
+        left: 5px;
+        background-color: transparent;
+      }
+
+      .Main2 {
+        width: 100vw;
+        min-height: 60vh;
+        background-color: blueviolet;
+        padding: 40px 20px;
+      }
+
+      /* Gallery styles */
+      .gallery {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .gallery-heading {
+        color: white;
+        text-align: center;
+        font-size: 40px;
+        margin: 0 0 20px 0;
+        font-weight: 700;
+      }
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        align-items: center;
+      }
+      .gallery-item {
+        background: transparent;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 8px;
+      }
+      .gallery-item img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border: 4px solid white;
+        box-sizing: border-box;
+        transition:
+          transform 250ms ease,
+          box-shadow 250ms ease;
+      }
+      .gallery-item img:hover {
+        transform: scale(1.1);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+      }
+      .product-name {
+        color: white;
+        margin-top: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        text-align: center;
+      }
+      .Main:hover .sub1 {
+        background-color: transparent;
+        color: red;
+        border: 15px solid red;
+        transform: rotate(-10deg);
+        left: 8vw;
+      }
+      .Main:hover .sub2 {
+        background-color: transparent;
+        color: green;
+        border: 15px solid green;
+        transform: rotate(10deg);
+      }
+
+      .Main:hover .sub3 {
+        background-color: transparent;
+        color: dodgerblue;
+        border: 15px solid dodgerblue;
+        transform: rotate(-10deg);
+        right: 32vw;
+      }
+
+      .Main:hover .sub4 {
+        background-color: transparent;
+        color: yellow;
+        border: 15px solid yellow;
+        transform: rotate(10deg);
+        right: 12vw;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="Main">
+      <div class="Box sub1">Z</div>
+      <div class="Box sub2">O</div>
+      <div class="Box sub3">H</div>
+      <div class="Box sub4">O</div>
+      <div class="sub5">
+        <img
+          src="https://www.zohowebstatic.com/sites/default/files/zoho_general_pages/dont-3.png"
+          alt="logo"
+        />
+      </div>
+    </div>
+
+    <div class="Main2">
+      <div class="gallery">
+        <h2 class="gallery-heading">Our Software Products</h2>
+        <div class="gallery-grid">
+          <!-- 24 product items -->
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-mail"
+              src="https://picsum.photos/seed/zoho-mail/300/180"
+              alt="Zoho Mail"
+            />
+            <div class="product-name">Zoho Mail</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-crm"
+              src="https://picsum.photos/seed/zoho-crm/300/180"
+              alt="Zoho CRM"
+            />
+            <div class="product-name">Zoho CRM</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-projects"
+              src="https://picsum.photos/seed/zoho-projects/300/180"
+              alt="Zoho Projects"
+            />
+            <div class="product-name">Zoho Projects</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-books"
+              src="https://picsum.photos/seed/zoho-books/300/180"
+              alt="Zoho Books"
+            />
+            <div class="product-name">Zoho Books</div>
+          </div>
+
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-invoice"
+              src="https://picsum.photos/seed/zoho-invoice/300/180"
+              alt="Zoho Invoice"
+            />
+            <div class="product-name">Zoho Invoice</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-desk"
+              src="https://picsum.photos/seed/zoho-desk/300/180"
+              alt="Zoho Desk"
+            />
+            <div class="product-name">Zoho Desk</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-people"
+              src="https://picsum.photos/seed/zoho-people/300/180"
+              alt="Zoho People"
+            />
+            <div class="product-name">Zoho People</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-recruit"
+              src="https://picsum.photos/seed/zoho-recruit/300/180"
+              alt="Zoho Recruit"
+            />
+            <div class="product-name">Zoho Recruit</div>
+          </div>
+
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-analytics"
+              src="https://picsum.photos/seed/zoho-analytics/300/180"
+              alt="Zoho Analytics"
+            />
+            <div class="product-name">Zoho Analytics</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-creator"
+              src="https://picsum.photos/seed/zoho-creator/300/180"
+              alt="Zoho Creator"
+            />
+            <div class="product-name">Zoho Creator</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-meeting"
+              src="https://picsum.photos/seed/zoho-meeting/300/180"
+              alt="Zoho Meeting"
+            />
+            <div class="product-name">Zoho Meeting</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-cliq"
+              src="https://picsum.photos/seed/zoho-cliq/300/180"
+              alt="Zoho Cliq"
+            />
+            <div class="product-name">Zoho Cliq</div>
+          </div>
+
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-sign"
+              src="https://picsum.photos/seed/zoho-sign/300/180"
+              alt="Zoho Sign"
+            />
+            <div class="product-name">Zoho Sign</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-campaigns"
+              src="https://picsum.photos/seed/zoho-campaigns/300/180"
+              alt="Zoho Campaigns"
+            />
+            <div class="product-name">Zoho Campaigns</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-social"
+              src="https://picsum.photos/seed/zoho-social/300/180"
+              alt="Zoho Social"
+            />
+            <div class="product-name">Zoho Social</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-inventory"
+              src="https://picsum.photos/seed/zoho-inventory/300/180"
+              alt="Zoho Inventory"
+            />
+            <div class="product-name">Zoho Inventory</div>
+          </div>
+
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-expense"
+              src="https://picsum.photos/seed/zoho-expense/300/180"
+              alt="Zoho Expense"
+            />
+            <div class="product-name">Zoho Expense</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-commerce"
+              src="https://picsum.photos/seed/zoho-commerce/300/180"
+              alt="Zoho Commerce"
+            />
+            <div class="product-name">Zoho Commerce</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-showtime"
+              src="https://picsum.photos/seed/zoho-showtime/300/180"
+              alt="Zoho Showtime"
+            />
+            <div class="product-name">Zoho Showtime</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-notebook"
+              src="https://picsum.photos/seed/zoho-notebook/300/180"
+              alt="Zoho Notebook"
+            />
+            <div class="product-name">Zoho Notebook</div>
+          </div>
+
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-forms"
+              src="https://picsum.photos/seed/zoho-forms/300/180"
+              alt="Zoho Forms"
+            />
+            <div class="product-name">Zoho Forms</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-sprints"
+              src="https://picsum.photos/seed/zoho-sprints/300/180"
+              alt="Zoho Sprints"
+            />
+            <div class="product-name">Zoho Sprints</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-vault"
+              src="https://picsum.photos/seed/zoho-vault/300/180"
+              alt="Zoho Vault"
+            />
+            <div class="product-name">Zoho Vault</div>
+          </div>
+          <div class="gallery-item">
+            <img
+              data-slug="zoho-workdrive"
+              src="https://picsum.photos/seed/zoho-workdrive/300/180"
+              alt="Zoho WorkDrive"
+            />
+            <div class="product-name">Zoho WorkDrive</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        const exts = ["png", "svg", "jpg", "webp"];
+        document.querySelectorAll("img[data-slug]").forEach((img) => {
+          const slug = img.dataset.slug;
+          if (!slug) return;
+          let found = false;
+          for (const e of exts) {
+            if (found) break;
+            const candidate = `images/${slug}.${e}`;
+            const tester = new Image();
+            tester.onload = (function (src) {
+              return function () {
+                if (!found) {
+                  img.src = src;
+                  found = true;
+                }
+              };
+            })(candidate);
+            tester.onerror = function () {};
+            tester.src = candidate;
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
